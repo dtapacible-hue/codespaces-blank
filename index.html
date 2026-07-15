@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Simple Website</title>
+    
+    <!-- 👇 THIS IS TAILWIND! This line magically turns on all the styling. -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex flex-col min-h-screen justify-between">
+
+    <!-- 1. HEADER -->
+    <header class="bg-white p-4 shadow-md flex justify-between items-center">
+        <h1 class="text-xl font-bold text-blue-600">My Website</h1>
+        <nav class="space-x-4">
+            <a href="#" class="text-gray-600 hover:text-blue-600">Home</a>
+            <a href="#" class="text-gray-600 hover:text-blue-600">About</a>
+        </nav>
+    </header>
+
+    <!-- 2. MAIN CONTENT -->
+    <main class="p-8 max-w-lg mx-auto text-center">
+        <h2 class="text-3xl font-bold mb-4">Modern Web Development</h2>
+        <p class="text-gray-700">
+            Modern web development is all about making websites look great on both phones and computers. 
+            Using tools like Tailwind CSS makes styling fast and simple!
+        </p>
+    </main>
+
+    <!-- 3. FOOTER -->
+    <footer class="bg-gray-800 text-white p-4 text-center text-sm">
+        <p>&copy; 2026 My School Assessment</p>
+    </footer>
+
+</body>
+</html>
